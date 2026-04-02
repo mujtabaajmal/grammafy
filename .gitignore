@@ -1,0 +1,32 @@
+cat > .gitignore << 'EOF'
+# Virtual environment
+venv/
+
+# Logs
+logs/
+*.log
+
+# Resources (runtime data)
+resources/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+EOF
+
+# T5 model weights
+services/t5_service/local_model/
+
+# LanguageTool binary (download separately)
+services/lt_service/LanguageTool-6.6/
+
+# Java artifacts
+*.jar
+EOF
